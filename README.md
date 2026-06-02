@@ -230,16 +230,6 @@ Contributions, issues, and feature requests are welcome! Feel free to check issu
 
 This project is available for educational and analytical purposes.
 
-## 👤 Author
-
-**Vineet Patel**
-- Email: vineetpatel468@gmail.com
-- GitHub: [@vineet416](https://github.com/vineet416)
-- LinkedIn: [@vineet416](https://www.linkedin.com/in/vineet416/)
-
-## 📧 Contact
-
-For any questions or feedback regarding this project, please feel free to reach out.
 
 ---
 
